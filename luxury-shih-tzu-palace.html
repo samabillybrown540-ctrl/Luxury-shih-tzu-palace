@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luxury Shih Tzu Palace | Shih Tzu Puppies for Sale</title>
+<meta name="description" content="Luxury Shih Tzu Palace: 10 years of raising healthy, vaccinated, dewormed and microchipped Shih Tzu puppies. Health guarantee and delivery available.">
+<meta name="theme-color" content="#3b1f2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#3b1f2b;--gold:#c9a24a;--cream:#fbf6ee;--ink:#2a2026;--muted:#6b5f66;--line:#eadfd2;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.2}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,92%);margin:0 auto}
+section{padding:90px 0}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:10px}
+.title{font-size:clamp(1.9rem,3.8vw,2.7rem);color:var(--plum);margin-bottom:14px}
+.lead{color:var(--muted);max-width:640px}
+.center{text-align:center}.center .lead{margin:0 auto}
+.head{margin-bottom:50px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:transform .25s,background .25s,color .25s}
+.btn-gold{background:var(--gold);color:var(--plum)}
+.btn-gold:hover{transform:translateY(-2px);background:#d7b35f}
+.btn-line{border-color:var(--plum);color:var(--plum);background:transparent}
+.btn-line:hover{background:var(--plum);color:#fff}
+.btn[disabled]{opacity:.5;pointer-events:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--plum);color:#fff;padding:18px 0;transition:padding .3s,box-shadow .3s}
+header.scrolled{padding:12px 0;box-shadow:0 8px 24px -12px rgba(0,0,0,.5)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.2rem;text-decoration:none;color:#fff}
+.logo span{color:var(--gold)}
+.menu{display:flex;gap:28px;list-style:none;align-items:center}
+.menu a{text-decoration:none;font-size:.93rem;opacity:.9}
+.menu a:hover{color:var(--gold);opacity:1}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer;width:44px;height:44px}
+/* Hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:130px 0 90px;background:linear-gradient(135deg,#3b1f2b,#55304a);color:#fff}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5.5vw,4.2rem);margin-bottom:20px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{color:rgba(255,255,255,.8);font-size:1.1rem;max-width:520px;margin-bottom:34px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-ctas .btn-line{color:#fff;border-color:#fff}
+.hero-ctas .btn-line:hover{background:#fff;color:var(--plum)}
+.photo{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;border:6px solid rgba(201,162,74,.55);background:linear-gradient(160deg,#7a4a6b,#c9a24a);display:grid;place-items:center;text-align:center;padding:20px;font-size:.95rem;color:#fff}
+.photo img{width:100%;height:100%;object-fit:cover}
+.trust{display:flex;gap:30px;flex-wrap:wrap;margin-top:44px;font-size:.9rem;color:rgba(255,255,255,.75)}
+.trust strong{display:block;color:var(--gold);font-family:"Playfair Display",serif;font-size:1.5rem}
+/* Puppies */
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.filter{padding:10px 22px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-family:inherit;font-weight:600;font-size:.9rem;color:var(--plum);transition:all .25s}
+.filter.active,.filter:hover{background:var(--plum);color:#fff;border-color:var(--plum)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.pup{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);transition:transform .35s,box-shadow .35s;animation:rise .6s both}
+.pup:hover{transform:translateY(-6px);box-shadow:0 20px 40px -22px rgba(59,31,43,.5)}
+.pup .img{aspect-ratio:4/3;background:linear-gradient(135deg,#e9d7c2,#d8b98f);display:grid;place-items:center;color:var(--plum);font-size:.85rem;padding:12px;text-align:center;overflow:hidden}
+.pup .img img{width:100%;height:100%;object-fit:cover}
+.pup .body{padding:22px}
+.pup h3{font-size:1.3rem;color:var(--plum);margin:10px 0 6px}
+.pup dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.9rem;margin:12px 0 18px}
+.pup dt{color:var(--muted)}
+.pup dd{font-weight:600}
+.status{display:inline-block;padding:4px 12px;border-radius:999px;font-size:.78rem;font-weight:700}
+.s-available{background:#e3f5e8;color:#22703a}
+.s-reserved{background:#fdf1d6;color:#8a6212}
+.s-sold{background:#eee;color:#666}
+.pup .btn{width:100%;padding:11px;border-color:var(--plum);color:var(--plum);background:transparent}
+.pup .btn:hover{background:var(--plum);color:#fff}
+.empty{text-align:center;color:var(--muted);display:none;margin-top:20px}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+/* Parents */
+.parents{background:#fff}
+.par-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.par{background:var(--cream);border-radius:var(--r);padding:30px;display:flex;gap:22px;align-items:center;border:1px solid var(--line)}
+.par .ph{flex:0 0 130px;height:150px;border-radius:14px;background:linear-gradient(160deg,#7a4a6b,#c9a24a);display:grid;place-items:center;color:#fff;font-family:"Playfair Display",serif;font-size:2rem;overflow:hidden}
+.par .ph img{width:100%;height:100%;object-fit:cover}
+.par h3{color:var(--plum);font-size:1.4rem;margin-bottom:6px}
+.par p{color:var(--muted);font-size:.93rem}
+/* Features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;transition:transform .3s,border-color .3s}
+.feat:hover{transform:translateY(-5px);border-color:var(--gold)}
+.feat .ico{font-size:2rem;margin-bottom:12px}
+.feat h3{color:var(--plum);font-size:1.2rem;margin-bottom:8px}
+.feat p{color:var(--muted);font-size:.95rem}
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.plum-box{background:var(--plum);color:#fff;border-radius:24px;padding:50px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end}
+.plum-box blockquote{font-family:"Playfair Display",serif;font-size:1.5rem;line-height:1.4}
+.plum-box small{display:block;margin-top:18px;color:var(--gold)}
+.ticks{list-style:none;display:grid;gap:12px;margin:24px 0 30px}
+.ticks li::before{content:"✓ ";color:var(--gold);font-weight:700}
+/* Testimonials */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+.q{background:var(--cream);border-radius:var(--r);padding:30px;border:1px solid var(--line)}
+.q .stars{color:var(--gold);letter-spacing:3px;margin-bottom:12px}
+.q p{margin-bottom:18px}
+.q strong{color:var(--plum)}
+/* FAQ */
+.faq-wrap{max-width:820px;margin:0 auto}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+summary{cursor:pointer;padding:20px 24px;font-weight:600;color:var(--plum);list-style:none;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:1.4rem}
+details[open] summary::after{content:"–"}
+details p{padding:0 24px 20px;color:var(--muted)}
+/* Contact */
+.contact{background:var(--plum);color:#fff}
+.contact .title{color:#fff}
+.contact .lead{color:rgba(255,255,255,.75)}
+.contact .eyebrow{color:var(--gold)}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.info p{margin-bottom:14px}
+.info a{color:var(--gold)}
+form.form{background:#fff;color:var(--ink);border-radius:22px;padding:40px;display:grid;gap:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:.88rem;font-weight:600;color:var(--plum)}
+.field input,.field select,.field textarea{font:inherit;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;background:#fdfaf6;width:100%}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,162,74,.2)}
+.field.invalid input,.field.invalid textarea{border-color:#dc2626}
+.err{display:none;color:#dc2626;font-size:.82rem}
+.field.invalid .err{display:block}
+form.form .btn{width:100%;padding:16px}
+.btn.loading{opacity:.7;pointer-events:none}
+.spin{display:none;width:16px;height:16px;border:2px solid rgba(59,31,43,.3);border-top-color:var(--plum);border-radius:50%;animation:sp .7s linear infinite}
+.loading .spin{display:inline-block}
+@keyframes sp{to{transform:rotate(360deg)}}
+.thanks{display:none;text-align:center;padding:20px}
+.thanks.show{display:block}
+.thanks h3{color:var(--plum);font-size:1.6rem;margin-bottom:8px}
+.hp{position:absolute;left:-9999px}
+/* Footer */
+footer{background:#24141c;color:rgba(255,255,255,.7);padding:50px 0 30px;font-size:.92rem}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;align-items:center}
+footer .logo{color:#fff}
+.socials{display:flex;gap:18px}
+.socials a{color:var(--gold);text-decoration:none;font-weight:600}
+.socials a:hover{text-decoration:underline}
+.copy{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);text-align:center;font-size:.85rem}
+/* Responsive */
+@media(max-width:900px){
+  .hero-grid,.split,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .photo{max-width:440px;margin:0 auto;width:100%}
+  section{padding:70px 0}
+}
+@media(max-width:820px){
+  .burger{display:block}
+  .menu{position:fixed;inset:0;background:var(--plum);flex-direction:column;justify-content:center;gap:28px;font-size:1.2rem;transform:translateY(-100%);transition:transform .4s;z-index:-1}
+  .menu.open{transform:none}
+  .menu a{font-size:1.2rem}
+  header{z-index:60}
+}
+@media(max-width:600px){
+  .row,.par-grid{grid-template-columns:1fr}
+  .par{flex-direction:column;text-align:center}
+  form.form{padding:26px}
+  .plum-box{padding:32px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a href="#home" class="logo">Luxury <span>Shih Tzu</span> Palace</a>
+    <ul class="menu" id="menu">
+      <li><a href="#puppies">Puppies</a></li>
+      <li><a href="#parents">Our Parents</a></li>
+      <li><a href="#health">Health</a></li>
+      <li><a href="#delivery">Delivery</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">10 years of raising puppies with love</span>
+      <h1>Healthy, happy <em>Shih Tzu</em> puppies, raised with care.</h1>
+      <p>Vaccinated, dewormed, microchipped and backed by our health guarantee. Available in many beautiful colors at 8, 9 and 12 weeks.</p>
+      <div class="hero-ctas">
+        <a href="#puppies" class="btn btn-gold">View available puppies</a>
+        <a href="#contact" class="btn btn-line">Contact us</a>
+      </div>
+      <div class="trust">
+        <div><strong>10+</strong>Years breeding</div>
+        <div><strong>100%</strong>Vaccinated & dewormed</div>
+        <div><strong>Included</strong>Health guarantee</div>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="images/hero.jpg" alt="Shih Tzu puppy from Luxury Shih Tzu Palace" onerror="this.remove()">
+      <span>Add your hero photo<br>(images/hero.jpg)</span>
+    </div>
+  </div>
+</section>
+
+<section id="puppies">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Available puppies</span>
+      <h2 class="title">Find your perfect companion</h2>
+      <p class="lead">Filter by age to see who is ready to go home. Availability is updated as puppies are reserved.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter by age">
+      <button class="filter active" data-age="all">All ages</button>
+      <button class="filter" data-age="8">8 weeks</button>
+      <button class="filter" data-age="9">9 weeks</button>
+      <button class="filter" data-age="12">12 weeks</button>
+    </div>
+    <div class="grid" id="puppy-grid"></div>
+    <p class="empty" id="empty">No puppies at this age right now. Contact us to join the waiting list.</p>
+  </div>
+</section>
+
+<section class="parents" id="parents">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Our parents</span>
+      <h2 class="title">Meet the family</h2>
+      <p class="lead">Our dogs live with us as family, chosen for temperament, health and appearance.</p>
+    </div>
+    <div class="par-grid">
+      <article class="par">
+        <div class="ph"><img src="images/adam.jpg" alt="Adam, Shih Tzu sire" onerror="this.remove()">A</div>
+        <div><h3>Adam</h3><p>Sire. Add his details, titles and health testing here.</p></div>
+      </article>
+      <article class="par">
+        <div class="ph"><img src="images/brian.jpg" alt="Brian, Shih Tzu dam" onerror="this.remove()">B</div>
+        <div><h3>Brian</h3><p>Dam. Add her details, titles and health testing here.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="health">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Health & policies</span>
+      <h2 class="title">Every puppy leaves with a strong start</h2>
+    </div>
+    <div class="features">
+      <article class="feat"><div class="ico">💉</div><h3>Vaccinated</h3><p>All puppies are vaccinated according to their age.</p></article>
+      <article class="feat"><div class="ico">🪱</div><h3>Dewormed</h3><p>Dewormed on a regular schedule for a healthy start.</p></article>
+      <article class="feat"><div class="ico">🔖</div><h3>Microchipped</h3><p>Every puppy is microchipped before going to its new home.</p></article>
+      <article class="feat"><div class="ico">🛡️</div><h3>Health guarantee</h3><p>Full guarantee details are provided with each puppy at sale.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="delivery" style="background:#fff">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Delivery</span>
+      <h2 class="title">We can bring your puppy to you</h2>
+      <p class="lead">Our delivery service helps your new family member travel home safely and comfortably.</p>
+      <ul class="ticks" style="margin-top:22px">
+        <li>Safe, comfortable transport</li>
+        <li>Delivery available; contact us to confirm your area</li>
+        <li>Pickup at our location is also welcome</li>
+      </ul>
+      <a href="#contact" class="btn btn-gold">Ask about delivery</a>
+    </div>
+    <div class="plum-box">
+      <blockquote>“A puppy raised with care from day one is a joy for life.”</blockquote>
+      <small>Luxury Shih Tzu Palace</small>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <div class="plum-box">
+      <blockquote>Ten years of devotion, one puppy at a time.</blockquote>
+      <small>Our story</small>
+    </div>
+    <div>
+      <span class="eyebrow">About us</span>
+      <h2 class="title">Ten years of dedication to Shih Tzus</h2>
+      <p class="lead">For about ten years we have bred Shih Tzus with a focus on health, temperament and beauty. Every puppy is raised in our home, handled daily and socialized from the start.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Happy families</span>
+      <h2 class="title">What our buyers say</h2>
+    </div>
+    <div class="quotes">
+      <div class="q"><div class="stars">★★★★★</div><p>“Our puppy arrived healthy and happy, with all the paperwork ready.”</p><strong>— Customer name, City</strong></div>
+      <div class="q"><div class="stars">★★★★★</div><p>“Delivery was smooth and the team kept us updated the whole way.”</p><strong>— Customer name, City</strong></div>
+      <div class="q"><div class="stars">★★★★★</div><p>“Clearly loved and well socialized. We would buy from them again.”</p><strong>— Customer name, City</strong></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq-wrap">
+    <div class="head center">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="title">Questions & answers</h2>
+    </div>
+    <details open><summary>Are the puppies vaccinated and dewormed?</summary><p>Yes. All puppies are vaccinated and dewormed according to their age.</p></details>
+    <details><summary>Are the puppies microchipped?</summary><p>Yes, every puppy is microchipped before going to its new home.</p></details>
+    <details><summary>Do you offer a health guarantee?</summary><p>Yes. Full guarantee details are provided with each puppy at the time of sale.</p></details>
+    <details><summary>Do you deliver?</summary><p>Yes, we offer delivery. Contact us with your location and we will confirm options and costs.</p></details>
+    <details><summary>What ages are available?</summary><p>We currently have puppies at 8, 9 and 12 weeks, in a variety of colors.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="info">
+      <span class="eyebrow">Contact</span>
+      <h2 class="title">Reserve your puppy today</h2>
+      <p class="lead" style="margin-bottom:24px">Send us a message and we will reply with availability, pricing and delivery options.</p>
+      <p><strong>Email:</strong> <a href="mailto:billygrayman@gmail.com">billygrayman@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+10000000000">[Add phone number]</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/10000000000">[Add WhatsApp number]</a></p>
+    </div>
+    <form class="form" id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+      <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+      <div class="row">
+        <div class="field" data-f><label for="n">Your name</label><input id="n" name="name" required autocomplete="name"><span class="err">Please enter your name.</span></div>
+        <div class="field" data-f><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"><span class="err">Please enter a valid email.</span></div>
+      </div>
+      <div class="field">
+        <label for="p">Puppy age interested in</label>
+        <select id="p" name="age"><option>8 weeks</option><option>9 weeks</option><option>12 weeks</option><option>Not sure yet</option></select>
+      </div>
+      <div class="field" data-f><label for="m">Message</label><textarea id="m" name="message" required minlength="10"></textarea><span class="err">Please write at least 10 characters.</span></div>
+      <button class="btn btn-gold" type="submit" id="sub"><span class="spin"></span><span>Send inquiry</span></button>
+      <div class="thanks" id="thanks" role="status"><h3>Thank you!</h3><p>We have received your message and will be in touch soon.</p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a href="#home" class="logo">Luxury <span>Shih Tzu</span> Palace</a>
+      <div class="socials">
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+    <div class="copy">© <span id="yr">2026</span> Luxury Shih Tzu Palace. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+/* ===== EDIT YOUR PUPPIES HERE =====
+   One block per puppy. price: null shows "On request".
+   status: "available" | "reserved" | "sold"
+   photo: a path such as "images/puppy1.jpg", or "" for a placeholder */
+const PUPPIES = [
+  { name:"Puppy 1", age:8,  color:"Gold & White",   sex:"Female", price:null, status:"available", photo:"" },
+  { name:"Puppy 2", age:9,  color:"Black & Silver", sex:"Male",   price:null, status:"available", photo:"" },
+  { name:"Puppy 3", age:12, color:"Brindle",        sex:"Female", price:null, status:"reserved",  photo:"" }
+];
+
+const grid=document.getElementById('puppy-grid'),empty=document.getElementById('empty');
+const labels={available:'Available',reserved:'Reserved',sold:'Sold'};
+function render(filter='all'){
+  const list=PUPPIES.filter(p=>filter==='all'||p.age==filter);
+  grid.innerHTML=list.map((p,i)=>`
+    <article class="pup" style="animation-delay:${i*0.08}s">
+      <div class="img">${p.photo?`<img src="${p.photo}" alt="${p.name}, ${p.color} Shih Tzu puppy" loading="lazy">`:'Add photo'}</div>
+      <div class="body">
+        <span class="status s-${p.status}">${labels[p.status]}</span>
+        <h3>${p.name}</h3>
+        <dl><dt>Age</dt><dd>${p.age} weeks</dd><dt>Color</dt><dd>${p.color}</dd><dt>Sex</dt><dd>${p.sex}</dd><dt>Price</dt><dd>${p.price?'$'+p.price.toLocaleString():'On request'}</dd></dl>
+        ${p.status==='available'
+          ? '<a class="btn" href="#contact">Inquire about this puppy</a>'
+          : `<button class="btn" disabled>${labels[p.status]}</button>`}
+      </div>
+    </article>`).join('');
+  empty.style.display=list.length?'none':'block';
+}
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');render(b.dataset.age);
+}));
+render();
+
+// Header shadow + mobile menu
+const topBar=document.getElementById('top'),burger=document.getElementById('burger'),menu=document.getElementById('menu');
+addEventListener('scroll',()=>topBar.classList.toggle('scrolled',scrollY>30),{passive:true});
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.textContent=o?'✕':'☰'});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.textContent='☰';burger.setAttribute('aria-expanded',false)}));
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+// Form validation and submission
+const form=document.getElementById('form'),sub=document.getElementById('sub'),thanks=document.getElementById('thanks');
+const checks={name:v=>v.trim().length>=2,email:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()),message:v=>v.trim().length>=10};
+function check(input){const ok=checks[input.name]?checks[input.name](input.value):true;input.closest('[data-f]').classList.toggle('invalid',!ok);return ok}
+form.querySelectorAll('[data-f] input,[data-f] textarea').forEach(i=>i.addEventListener('blur',()=>check(i)));
+function showThanks(){form.querySelectorAll('.row,.field,#sub').forEach(el=>el.style.display='none');thanks.classList.add('show')}
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(form.website.value)return; // spam trap
+  const fields=[...form.querySelectorAll('[data-f] input,[data-f] textarea')];
+  if(!fields.map(check).every(Boolean)){fields.find(f=>f.closest('.invalid')).focus();return}
+  sub.classList.add('loading');
+  if(form.action.includes('YOUR_FORM_ID')){
+    // Demo mode until the Formspree ID is added: show the thank-you message only
+    await new Promise(r=>setTimeout(r,1000));sub.classList.remove('loading');showThanks();return;
+  }
+  try{
+    const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+    if(!r.ok)throw new Error();
+    showThanks();
+  }catch{
+    alert('Sorry, something went wrong. Please email billygrayman@gmail.com directly.');
+  }finally{sub.classList.remove('loading')}
+});
+</script>
+</body>
+</html>
