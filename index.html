@@ -6,9 +6,7 @@
 <title>Luxury Shih Tzu Palace | Shih Tzu Puppies for Sale</title>
 <meta name="description" content="Luxury Shih Tzu Palace: 10 years of raising healthy, vaccinated, dewormed and microchipped Shih Tzu puppies. Health guarantee and delivery available.">
 <meta name="theme-color" content="#3b1f2b">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <style>
 :root{--plum:#3b1f2b;--gold:#c9a24a;--cream:#fbf6ee;--ink:#2a2026;--muted:#6b5f66;--line:#eadfd2;--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -204,8 +202,7 @@ footer .logo{color:#fff}
       </div>
     </div>
     <div class="photo">
-      <img src="images/hero.jpg" alt="Shih Tzu puppy from Luxury Shih Tzu Palace" onerror="this.remove()">
-      <span>Add your hero photo<br>(images/hero.jpg)</span>
+      <img src="images/hero.svg" alt="Shih Tzu puppy from Luxury Shih Tzu Palace">
     </div>
   </div>
 </section>
@@ -237,11 +234,11 @@ footer .logo{color:#fff}
     </div>
     <div class="par-grid">
       <article class="par">
-        <div class="ph"><img src="images/adam.jpg" alt="Adam, Shih Tzu sire" onerror="this.remove()">A</div>
+        <div class="ph"><img src="images/adam.svg" alt="Adam, Shih Tzu sire"></div>
         <div><h3>Adam</h3><p>Sire. Add his details, titles and health testing here.</p></div>
       </article>
       <article class="par">
-        <div class="ph"><img src="images/brian.jpg" alt="Brian, Shih Tzu dam" onerror="this.remove()">B</div>
+        <div class="ph"><img src="images/brian.svg" alt="Brian, Shih Tzu dam"></div>
         <div><h3>Brian</h3><p>Dam. Add her details, titles and health testing here.</p></div>
       </article>
     </div>
@@ -372,9 +369,9 @@ footer .logo{color:#fff}
    status: "available" | "reserved" | "sold"
    photo: a path such as "images/puppy1.jpg", or "" for a placeholder */
 const PUPPIES = [
-  { name:"Puppy 1", age:8,  color:"Gold & White",   sex:"Female", price:null, status:"available", photo:"" },
-  { name:"Puppy 2", age:9,  color:"Black & Silver", sex:"Male",   price:null, status:"available", photo:"" },
-  { name:"Puppy 3", age:12, color:"Brindle",        sex:"Female", price:null, status:"reserved",  photo:"" }
+  { name:"Puppy 1", age:8,  color:"Gold & White",   sex:"Female", price:null, status:"available", photo:"images/puppy1.svg" },
+  { name:"Puppy 2", age:9,  color:"Black & Silver", sex:"Male",   price:null, status:"available", photo:"images/puppy2.svg" },
+  { name:"Puppy 3", age:12, color:"Brindle",        sex:"Female", price:null, status:"reserved",  photo:"images/puppy3.svg" }
 ];
 
 const grid=document.getElementById('puppy-grid'),empty=document.getElementById('empty');
